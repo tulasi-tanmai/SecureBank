@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureBank", "SecureBank.csproj", "{D818D57C-9123-058A-D6B3-1D21B4EF7254}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D818D57C-9123-058A-D6B3-1D21B4EF7254}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D818D57C-9123-058A-D6B3-1D21B4EF7254}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D818D57C-9123-058A-D6B3-1D21B4EF7254}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D818D57C-9123-058A-D6B3-1D21B4EF7254}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1F3AC5EF-344F-463B-9E8C-E523F124C0FE}
+	EndGlobalSection
+EndGlobal

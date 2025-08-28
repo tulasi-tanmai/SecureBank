@@ -1,0 +1,33 @@
+@{
+  
+    ViewData["Title"] = "Login";
+    var returnUrl = (string?)ViewData["ReturnUrl"] ?? "/";
+}
+
+<h2>Login</h2>
+
+<form method="post" asp-action="Login" asp-controller="Account">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="returnUrl" value="@returnUrl" />
+    <div class="form-row">
+        <label>Username</label>
+        <input name="username" required />
+    </div>
+    <div class="form-row">
+        <label>Password</label>
+        <input name="password" type="password" required />
+    </div>
+    <button type="submit">Login</button>
+</form>
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="validation">
+        @foreach (var e in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+        {
+            <div>@e.ErrorMessage</div>
+        }
+    </div>
+}
+
+<p class="hint">Demo credentials: admin / Admin@123  OR user1 / User@123</p>
